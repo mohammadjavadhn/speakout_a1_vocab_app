@@ -58,10 +58,6 @@ An offline-compatible, mobile-first HTML5 vocabulary study and practice web appl
 
 This app requires **no build tools, frameworks, or external assets**:
 
-1. Upload `index.html` to the root of a GitHub repository.
-2. Go to **Settings → Pages**, select the `main` branch (`/ (root)`), and click **Save**.
-3. Open the published GitHub Pages URL on any smartphone, tablet, or desktop browser.
-
 ---
 
 Made with ♥️ by **Teacher Hassani-Nejad** • [@MohammadJavadH](https://t.me/MohammadJavadH)
